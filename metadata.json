@@ -1,0 +1,7 @@
+{
+  "name": "ML Salary Predictor",
+  "description": "End-to-end Machine Learning salary prediction suite with FastAPI backend, Streamlit interactive dashboard, multi-model evaluation, and market analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
